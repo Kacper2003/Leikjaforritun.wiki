@@ -1,5 +1,4 @@
 ## (5%) Spurningar
-
 > 1. Hvað er leikjavél?
 > 2. Útskýrðu e. GameLoop í Unity.
 > 3. Hvað er e. asset? Nefndu algengar tegundir.
