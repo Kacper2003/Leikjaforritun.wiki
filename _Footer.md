@@ -1,1 +1,1 @@
-FORR2GL05DU-Hát - Kacper Kaczynski - Tækniskólinn
+FORR2GL05DU-Hát - Kacper Kaczynski - 2021
