@@ -16,4 +16,5 @@
 > * Hierarchy
 > * Inspector
 
+## (15%) Einfaldur leikur
 [Linkur á myndband](https://youtu.be/nzNk1gVuZII)
