@@ -1,6 +1,6 @@
 ## (5%) Spurningar
 1. Hvað er leikjavél?
-* Leikjavél er hugbúnaður sem styður við þróun tölvuleikja.
+> * Leikjavél er hugbúnaður sem styður við þróun tölvuleikja.
 2. Útskýrðu e. GameLoop í Unity.
 > * GameLoop leyfir leiknum að keyra slétt sama hvað notandinn gerir (Awake, Start, Update).
 3. Hvað er e. asset? Nefndu algengar tegundir.
@@ -15,3 +15,5 @@
 > * Project
 > * Hierarchy
 > * Inspector
+
+[Linkur á myndband](https://youtu.be/nzNk1gVuZII)
