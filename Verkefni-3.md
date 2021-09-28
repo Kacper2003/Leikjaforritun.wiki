@@ -3,3 +3,5 @@ Leikurinn snýst um að finna alla "óvini" og drepa þá með því að skjóta
 * [Scripts](https://github.com/Kacper2003/Leikjaforritun/tree/main/Scripts)
 
 * [Assets](https://github.com/Kacper2003/Leikjaforritun/tree/main/Assets)
+
+* [Release af leiknum](https://github.com/Kacper2003/Leikjaforritun/blob/main/Terrain.exe)
