@@ -1,4 +1,4 @@
-* [Gameplay]()
+* [Gameplay](https://youtu.be/3K2sOhhEzkY)
 
 * [Scripts](https://github.com/Kacper2003/Leikjaforritun/tree/main/Scripts4)
 
