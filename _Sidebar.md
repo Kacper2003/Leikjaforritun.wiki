@@ -6,4 +6,4 @@
 
 * [Verkefni 4](https://github.com/Kacper2003/Leikjaforritun/wiki/Verkefni-4)
 
-* [Verkefni 5}(https://github.com/Kacper2003/Leikjaforritun/wiki/Verkefni-5)
+* [Verkefni 5](https://github.com/Kacper2003/Leikjaforritun/wiki/Verkefni-5)
